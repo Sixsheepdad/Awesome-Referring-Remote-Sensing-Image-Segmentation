@@ -49,6 +49,7 @@ A curated list of papers and datasets for **Referring Remote Sensing Image Segme
 | [Referring Remote Sensing Image Segmentation Method Based on Scene-Aware Guided Network Model](https://doi.org/10.1016/j.jag.2026.105457) | ![JAG](https://img.shields.io/badge/JAG-2026-green) | [GitHub](https://github.com/taloen920/SAGNet) |
 | [DGL-RSIS: Decoupling global spatial context and local class semantics for training-free remote sensing image segmentation](https://doi.org/10.1016/j.jag.2026.105113) | ![JAG](https://img.shields.io/badge/JAG-2026-green) | [GitHub](https://github.com/designer1024/DGL-RSIS) |
 | [GeoSelect: Spatial-Program Execution for Training-Free Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3734378) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/Avalon-S/GeoSelect) |
+| [M3RIS: Mutual Modulation Mamba Network for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3730817) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | - |
 
 ---
 
