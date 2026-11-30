@@ -52,6 +52,8 @@ A curated list of papers and datasets for **Referring Remote Sensing Image Segme
 | [M3RIS: Mutual Modulation Mamba Network for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3730817) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | - |
 | [AeroReformer2: Spoken-query referring segmentation for aerial images](https://doi.org/10.1016/j.isprsjprs.2026.10.009) | ![ISPRS JPRS](https://img.shields.io/badge/ISPRS%20JPRS-2026-green) | [GitHub](https://github.com/lironui/AeroReformer2) |
 | [CroBIM-V: Memory-Quality Controlled Remote Sensing Referring Video Object Segmentation](https://doi.org/10.1109/TGRS.2026.3678310) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | - |
+| [DiCoR: Decoupled Referent Disambiguation and Contour Recalibration for Efficient Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757401) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/zyGao1126/DiCoR) |
+| [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757857) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/quanweiliu/VPRef) |
 
 ---
 
@@ -72,6 +74,7 @@ A curated list of papers and datasets for **Referring Remote Sensing Image Segme
 | LandRef | [Referring Remote Sensing Image Segmentation Method Based on Scene-Aware Guided Network Model](https://doi.org/10.1016/j.jag.2026.105457) | 2026 | 14,391 image-caption-mask triplets across diverse geographical environments (land-cover referring segmentation) | [GitHub](https://github.com/taloen920/SAGNet) |
 | VoiceAeroRef | [AeroReformer2: Spoken-query referring segmentation for aerial images](https://doi.org/10.1016/j.isprsjprs.2026.10.009) | 2026 | 52,466 valid image-expression-mask triplets (spoken-query RRSIS derived from RISBench), 236,524 clean speech recordings, 8 neural voices, 9 hard-noise test conditions | [HuggingFace](https://huggingface.co/datasets/lironui/VoiceAeroRef) (from [GitHub](https://github.com/lironui/AeroReformer2)) |
 | RS-RVOS Bench | [CroBIM-V: Memory-Quality Controlled Remote Sensing Referring Video Object Segmentation](https://doi.org/10.1109/TGRS.2026.3678310) | 2026 | 111 video sequences, ~25,000 frames, 213,000 temporal referring annotations (first large-scale remote sensing referring video object segmentation benchmark; causality-aware expressions from the initial frame) | - |
+| VPRef | [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757857) | 2026 | 46,972 language-image-annotation triplets, three-tier linguistic hierarchy (first cross-domain RRSIS benchmark; ISPRS Vaihingen/Potsdam) | [Google Drive](https://drive.google.com/drive/folders/1shQOuGhQwtvq_Q8WEKtg1-J5NeJ9nWyX) (from [GitHub](https://github.com/quanweiliu/VPRef)) |
 
 ---
 
