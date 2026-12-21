@@ -54,6 +54,8 @@ A curated list of papers and datasets for **Referring Remote Sensing Image Segme
 | [CroBIM-V: Memory-Quality Controlled Remote Sensing Referring Video Object Segmentation](https://doi.org/10.1109/TGRS.2026.3678310) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | - |
 | [DiCoR: Decoupled Referent Disambiguation and Contour Recalibration for Efficient Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757401) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/zyGao1126/DiCoR) |
 | [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757857) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/quanweiliu/VPRef) |
+| [Language-Guided Boundary-Aware Decoding for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3765051) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/Innerb/LGBAD) |
+| [SOR-RS: Segment or Reject for Fine-Grained Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3764065) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/Pokemore/SOR-RS) |
 
 ---
 
