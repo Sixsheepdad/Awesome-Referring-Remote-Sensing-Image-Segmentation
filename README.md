@@ -87,7 +87,3 @@ This list is automatically updated by AI every Monday.
 ## Contribution
 
 Welcome contributions! If you find any missing papers or datasets, feel free to open an issue or submit a pull request.
-
-## License
-
-MIT
