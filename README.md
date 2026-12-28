@@ -56,6 +56,8 @@ A curated list of papers and datasets for **Referring Remote Sensing Image Segme
 | [VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3757857) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/quanweiliu/VPRef) |
 | [Language-Guided Boundary-Aware Decoding for Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3765051) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/Innerb/LGBAD) |
 | [SOR-RS: Segment or Reject for Fine-Grained Referring Remote Sensing Image Segmentation](https://doi.org/10.1109/TGRS.2026.3764065) | ![TGRS](https://img.shields.io/badge/TGRS-2026-green) | [GitHub](https://github.com/Pokemore/SOR-RS) |
+| [S4ECA: Semantic-driven Scale and Spatial Selection for Efficient Cross-modal Alignment in Referring Remote Sensing Image Segmentation](https://doi.org/10.1016/j.isprsjprs.2026.12.018) | ![ISPRS JPRS](https://img.shields.io/badge/ISPRS%20JPRS-2026-green) | - |
+| [CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation](https://doi.org/10.1016/j.isprsjprs.2026.12.030) | ![ISPRS JPRS](https://img.shields.io/badge/ISPRS%20JPRS-2026-green) | [GitHub](https://github.com/xiangk0718/CAFI) |
 
 ---
 
